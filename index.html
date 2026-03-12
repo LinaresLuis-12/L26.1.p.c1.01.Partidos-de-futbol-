@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Equipo de Fútbol MVC</title>
+</head>
+<body>
+    <section id="vista_equipo">
+        <h2>Gestión del Equipo de Fútbol</h2>
+        <button id="btn_nuevoJuego">Reportar Nuevo Juego</button>
+        <br><br>
+        <div>Porcentaje de juegos ganados: <span id="lbl_porcentaje">0.00</span>%</div>
+        <div>Total de registros procesados: <span id="lbl_totalJuegos">0</span></div>
+    </section>
+
+    <section id="vista_juego" hidden>
+        <h2>Procesar Juego</h2>
+        <div>
+            <label>Resultado (1=Ganado, 0=Perdido):</label>
+            <input type="number" id="in_resultado" placeholder="Ej: 1">
+        </div>
+        <br>
+        <button id="btn_aceptar">Aceptar</button>
+        <button id="btn_cancelar">Cancelar</button>
+    </section>
+
+    <script type="module" src="dist/main.js"></script>
+</body>
+</html>
